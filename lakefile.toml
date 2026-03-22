@@ -1,0 +1,10 @@
+name = "tapl-lean"
+version = "0.1.0"
+defaultTargets = ["tapl-lean"]
+
+[[lean_lib]]
+name = "TaplLean"
+
+[[lean_exe]]
+name = "tapl-lean"
+root = "Main"
